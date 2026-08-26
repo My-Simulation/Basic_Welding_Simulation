@@ -1,1 +1,0 @@
-This is the simulation of Transparency,Translucent and Opaque.

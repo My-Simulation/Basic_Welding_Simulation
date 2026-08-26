@@ -18,6 +18,7 @@ public class QuizManager_AMD : MonoBehaviour
         public string observation;
 
     }
+    public TMP_Text HeadindMain;
     public TMP_Text questionText;
     public TMP_Text feedbackText;
     public Button[] answerButtons;          // For answers ≤ 23 characters
@@ -89,6 +90,13 @@ public class QuizManager_AMD : MonoBehaviour
         // Start the quiz
         ShowQuestion();
         SetButtonsState(true);
+
+        if(Menu_AMD.Instance.QuizCount == 0){
+            HeadindMain.text = "let us recall";
+        }
+        else if(Menu_AMD.Instance.QuizCount == 1){
+            HeadindMain.text = "Question";
+        }
     }
    
     private void ShowQuestion()
@@ -238,12 +246,12 @@ public class QuizManager_AMD : MonoBehaviour
             continueButton.gameObject.SetActive(true);
             ProceedToNextQuestion();
             SetButtonsState(false);
-            AudioManager_AMD.instance.Play(4);
+            AudioManager_AMD.instance.Play(11);
         }
         else
         {
             //For Incorrect Answer
-            AudioManager_AMD.instance.Play(2);
+            AudioManager_AMD.instance.Play(12);
             activeButtonsPerIndex[currentQuestion.correctAnswerIndex].GetComponent<Image>().color = SelectedCorrectColor;
             activeButtonsPerIndex[currentQuestion.correctAnswerIndex].transform.GetChild(1).gameObject.SetActive(true);
             ProceedToNextQuestion();

@@ -40,7 +40,7 @@ public class Menu_POS : MonoBehaviour, IMenu
         Activity = FindObjectOfType<Activity_POS>();
         if (SceneManager.GetActiveScene().name == "Simulation_TTO")
         {
-            Activity = FindObjectOfType<Activity_TTO>();
+          //  Activity = FindObjectOfType<Activity_TTO>();
         }
         else if (SceneManager.GetActiveScene().name == "Simulation_KE")
         {
@@ -76,7 +76,7 @@ public class Menu_POS : MonoBehaviour, IMenu
                     else if(b == LabelButton)
                     {
                         LabelsHolder.SetActive(false);
-                        CameraController_LOR.instance.ResetFocus();
+                      //  CameraController_LOR.instance.ResetFocus();
                         GameManager_Microorganisms.instance.ClearAllPreviousLabelInfos();
                     }
                     b.GetComponent<Image>().sprite = ButtonSprites[0];

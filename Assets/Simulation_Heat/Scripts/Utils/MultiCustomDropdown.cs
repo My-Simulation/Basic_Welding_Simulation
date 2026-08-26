@@ -113,10 +113,7 @@ public class MultiCustomDropdown : MonoBehaviour
             {
                 labelText.text = (index >= 0) ? options[index] : "Select";
             }
-            if(FindObjectOfType<Activity_TTO>())
-            {
-                FindObjectOfType<Activity_TTO>().OnSelectElement(currentIndex);
-            }
+           
             else
             {
                 OnValueChanged?.Invoke();

@@ -12,19 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad11049850ce06345a09805f57cee147, type: 3}
   m_Name: DefaulltConfig
   m_EditorClassIdentifier: 
-  zoomValue: 95
-  horizontalValue: 90
-  verticalValue: 0
-  desiredPanValue: {x: 0, y: 5, z: 0}
+  zoomValue: 5.5
+  horizontalValue: 180
+  verticalValue: 30
+  desiredPanValue: {x: 0, y: -0.79, z: 0}
   zoomDampening: 2
   rotationDampening: 1
   panDampening: 2
   zoomRate: 5
-  minZoom: 70
-  maxZoom: 105
-  isUseHorizontalLimit: 1
+  minZoom: 5
+  maxZoom: 6
+  isUseHorizontalLimit: 0
   minHorizontalValue: 30
   maxHorizontalValue: 150
   useVLimit: 1
-  minVerticalValue: -5
-  maxVerticalValue: 10
+  minVerticalValue: 25
+  maxVerticalValue: 40

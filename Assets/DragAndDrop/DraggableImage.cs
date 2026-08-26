@@ -1,361 +1,291 @@
-//using UnityEngine;
-//using UnityEngine.EventSystems;
-//using UnityEngine.UI;
-//using TMPro;
-
-//public class DraggableImage : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
-//{
-//    private RectTransform rectTransform;
-//    private CanvasGroup canvasGroup;
-//    private TMP_Text draggableText;
-//    private TMP_Text TargetText;
-//    private Vector2 originalPosition;
-//    private Canvas parentCanvas; // Reference to the Canvas this image belongs to
-
-
-//    [SerializeField] private Image targetImage; // Assign this in the Inspector
-//    [SerializeField] private float dropDistanceThreshold = 50f; // Distance in world units for a valid drop
-//    [SerializeField] private ActivityFocus focusScript;
-//    [SerializeField] private GameObject[] targetImageItem;
-//    [SerializeField] private int correspondingTargetIndex;
-//    private bool canDrag;
-
-//    private ActivityFocus activityFocus;
-
-//    void Awake()
-//    {
-//        // Get required components
-//        rectTransform = GetComponent<RectTransform>();
-//        activityFocus = GetComponent < ActivityFocus>();
-//        canvasGroup = GetComponent<CanvasGroup>();
-//        TargetText = GetComponentInChildren<TMP_Text>();
-//        draggableText = GetComponentInChildren<TMP_Text>();
-//        parentCanvas = GetComponentInParent<Canvas>(); // Get the parent Canvas
-
-//        // Add CanvasGroup if it doesn’t exist
-//        if (canvasGroup == null)
-//        {
-//            canvasGroup = gameObject.AddComponent<CanvasGroup>();
-//        }
-
-//        // Validate components
-//        if (draggableText == null)
-//        {
-//            Debug.LogError("DraggableImage requires a child Text component!");
-//        }
-//        if (targetImage == null)
-//        {
-//            Debug.LogError("Target Image must be assigned in the Inspector!");
-//        }
-//        if (parentCanvas == null)
-//        {
-//            Debug.LogError("DraggableImage must be a child of a Canvas!");
-//        }
-//        if (focusScript == null)
-//        {
-//            focusScript = FindObjectOfType<ActivityFocus>();
-//            if (focusScript == null) Debug.LogError("Focus script not found!");
-//        }
-
-//    }
-
-
-//    public void OnBeginDrag(PointerEventData eventData)
-//    {
-
-//        if (targetImage != null && targetImage.transform.childCount > 1)
-//        {
-
-//            Debug.Log("Dragging disabled: Target image already has a dropped text.");
-//            return; // Prevent dragging if child count is greater than 1
-//        }
-//        canDrag = true;
-//        FindObjectOfType<Menu_Heating>().isDragButtonOn = true;
-//        // Store the original position and allow raycasts to pass through while dragging
-//        originalPosition = rectTransform.anchoredPosition;
-//        canvasGroup.blocksRaycasts = false;
-//    }
-
-//    public void OnDrag(PointerEventData eventData)
-//    {
-
-//        // Move the entire image based on mouse movement, adjusted for canvas scale
-//        if (parentCanvas != null)
-//        {
-//            rectTransform.anchoredPosition += eventData.delta / parentCanvas.scaleFactor;
-//        }
-//    }
-
-//    public void OnEndDrag(PointerEventData eventData)
-//    {
-
-//        if (targetImage != null && targetImage.transform.childCount > 1)
-//        {
-//            rectTransform.anchoredPosition = originalPosition;
-//            Debug.Log("Dragging disabled: Target image already has a dropped text.");
-//            return; // Prevent dragging if child count is greater than 1
-//        }
-//        // Re-enable raycasts
-//        canvasGroup.blocksRaycasts = true;
-//        Vector3 screenSpaceTargetPosition = RectTransformUtility.WorldToScreenPoint(Camera.main, targetImage.transform.position);
-
-//        // Calculate the distance between the dragged object and the target in screen space
-//        float distance = Vector3.Distance(transform.position, screenSpaceTargetPosition);
-//        Debug.Log($"Distance to target: {distance}");
-//        if (activityFocus == null || activityFocus.GetCurrentTargetIndex() != correspondingTargetIndex)
-//        {
-//            rectTransform.anchoredPosition = originalPosition;
-//            Debug.Log($"{gameObject.name}: Cannot drop - corresponds to target {correspondingTargetIndex}, but current target is {activityFocus?.GetCurrentTargetIndex()}");
-//            return;
-//        }
-
-
-//        // Convert the draggable image’s position to world space
-//        Vector3 draggableWorldPos = rectTransform.position; // Already in world space since it’s a RectTransform in a Canvas
-
-//        // Get the target image’s world position
-//        Vector3 targetWorldPos = targetImage.rectTransform.position;
-
-//        // Calculate the distance between the draggable image and the target image in world space
-//        //float distance = Vector3.Distance(draggableWorldPos, targetWorldPos);
-//        Debug.Log(distance);
-//        // Check if the distance is within the threshold and text exists
-//        if (distance <= dropDistanceThreshold && draggableText != null)
-//        {
-//            // Move the text child to the target image
-//            //TargetText = draggableText;
-//            //   draggableText.transform.SetParent(targetImage.transform, false);
-//            // draggableText.rectTransform.anchoredPosition = Vector2.zero;
-//            // draggableText.fontSize = 10f;// Center the text
-//            GameObject textCopy = Instantiate(draggableText.gameObject, targetImage.transform, false);
-
-//            textCopy.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
-//            textCopy.GetComponent<TMP_Text>().fontSize = 10f;
-//            textCopy.AddComponent<GetTranslation>();
-//            if (focusScript != null)
-//            {
-//                focusScript.OnImageDroppedCorrectly();
-//            }
-
-//            // Turn off the original draggable image
-//            //gameObject.SetActive(false);
-//            rectTransform.anchoredPosition = originalPosition;
-//            //rectTransform.anchoredPosition = originalPosition;
-//        }
-//        else
-//        {
-//            // If not close enough, revert to the original position
-//            rectTransform.anchoredPosition = originalPosition;
-//        }
-//    }
-
-//    public void ResetActivity()
-//    {
-//       foreach(GameObject target in targetImageItem)
-//        {
-//            foreach (Transform child in target.transform)
-//            {
-//                Destroy(child.gameObject); 
-//            }
-//        }
-//       if(activityFocus != null)
-//        activityFocus.ResetActivityFocus();
-//       //activityFocus.
-//    }
-//}
+using System.Collections;
+using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
-using TMPro;
- 
+
+/// <summary>
+/// Attached to draggable items in the Drag & Drop quiz (e.g. SMAW, GMAW, OAW, RSW, RSEW, GTAW).
+/// Handles drag events, multi-touch safety, layout placeholder preservation, and drop communication with WeldingDragDropManager.
+/// Supports re-dragging placed items: placed items can still be dragged freely around the screen,
+/// but cannot be dropped again (they simply snap back to their home slot).
+/// </summary>
 public class DraggableImage : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
     private RectTransform rectTransform;
     private CanvasGroup canvasGroup;
     private TMP_Text draggableText;
-    private Vector2 originalPosition;
     private Canvas parentCanvas;
-    private bool multiTouchBlocked = false; // true when multi-finger touch prevents dragging
-  private bool isDraggingTouch = false;
+    private Graphic graphicComponent;
 
+    // Layout preservation fields
+    private Transform originalParent;
+    private int originalSiblingIndex;
+    private GameObject placeholder;
 
-    [SerializeField] private Image targetImage; // Assign in Inspector
-    [SerializeField] private float dropDistanceThreshold = 50f; // Distance in screen units
-    [SerializeField] private GameObject[] targetImageItem; // For reset
-    [SerializeField] private int correspondingTargetIndex; // Set in Inspector (e.g., 0, 1, 2, 3)
+    private bool isPlaced = false;
+    private bool multiTouchBlocked = false;
 
-    public   ActivityFocus activityFocus;
+    [Header("Item Configuration")]
+    [Tooltip("Target Family ID: 0 = Arc Welding, 1 = Gas Welding, 2 = Resistance Welding, -1 = Unplaceable Distractor")]
+    [SerializeField] private int correspondingTargetIndex = 0;
 
-    void Awake()
+    [Header("Visual Settings")]
+    [SerializeField] private float instantiatedFontSize = 14f;
+    public TMP_FontAsset poppins;
+
+    public int CorrespondingTargetIndex
     {
-        // Get required components
+        get => correspondingTargetIndex;
+        set => correspondingTargetIndex = value;
+    }
+
+    public bool IsPlaced => isPlaced;
+
+    private void Awake()
+    {
         rectTransform = GetComponent<RectTransform>();
         canvasGroup = GetComponent<CanvasGroup>();
         draggableText = GetComponentInChildren<TMP_Text>();
         parentCanvas = GetComponentInParent<Canvas>();
-        activityFocus = FindObjectOfType<ActivityFocus>();
+        graphicComponent = GetComponent<Graphic>();
 
-        // Add CanvasGroup if it doesn’t exist
         if (canvasGroup == null)
         {
             canvasGroup = gameObject.AddComponent<CanvasGroup>();
-        }
-
-        // Validate components
-        if (draggableText == null)
-        {
-            Debug.LogError($"{gameObject.name}: DraggableImage requires a child Text component!");
-        }
-        if (targetImage == null)
-        {
-            Debug.LogError($"{gameObject.name}: Target Image must be assigned in the Inspector!");
-        }
-        if (parentCanvas == null)
-        {
-            Debug.LogError($"{gameObject.name}: DraggableImage must be a child of a Canvas!");
-        }
-        if (activityFocus == null)
-        {
-            Debug.LogError($"{gameObject.name}: ActivityFocus script not found! Please ensure an ActivityFocus component exists in the scene.");
-        }
-        else
-        {
-            Debug.Log($"{gameObject.name}: ActivityFocus found, correspondingTargetIndex set to {correspondingTargetIndex}");
         }
     }
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-         if (Input.touchCount > 1)
-      {
-          multiTouchBlocked = true;
-          isDraggingTouch = false;
-          Debug.Log($"{gameObject.name}: BeginDrag blocked due to multi-touch ({Input.touchCount} touches).");
-          return;
-      }
-      multiTouchBlocked = false;
-      isDraggingTouch = (Input.touchCount == 1);
-
-        // Allow dragging for all images
-        if (targetImage != null && targetImage.transform.childCount > 1)
+        if (Input.touchCount > 1)
         {
-            Debug.Log($"{gameObject.name}: Dragging prevented - target already has a dropped text.");
+            multiTouchBlocked = true;
             return;
         }
-        activityFocus = FindObjectOfType<ActivityFocus>();
-        originalPosition = rectTransform.anchoredPosition;
-      //  canvasGroup.blocksRaycasts = false;
-        FindObjectOfType<Menu_AMD>().isDragButtonOn = true;
+
+        multiTouchBlocked = false;
+
+        if (parentCanvas == null) parentCanvas = GetComponentInParent<Canvas>();
+
+        // 1. Record original layout parent & sibling index
+        originalParent = transform.parent;
+        originalSiblingIndex = transform.GetSiblingIndex();
+
+        // 2. Create invisible placeholder in original layout to preserve slot and prevent shifting
+        if (originalParent != null)
+        {
+            placeholder = new GameObject($"{gameObject.name}_Placeholder", typeof(RectTransform));
+            placeholder.transform.SetParent(originalParent, false);
+            placeholder.transform.SetSiblingIndex(originalSiblingIndex);
+
+            RectTransform placeholderRect = placeholder.GetComponent<RectTransform>();
+            placeholderRect.sizeDelta = rectTransform.sizeDelta;
+
+            LayoutElement le = placeholder.AddComponent<LayoutElement>();
+            LayoutElement myLe = GetComponent<LayoutElement>();
+            if (myLe != null)
+            {
+                le.preferredWidth = myLe.preferredWidth;
+                le.preferredHeight = myLe.preferredHeight;
+                le.minWidth = myLe.minWidth;
+                le.minHeight = myLe.minHeight;
+                le.flexibleWidth = myLe.flexibleWidth;
+                le.flexibleHeight = myLe.flexibleHeight;
+            }
+            else
+            {
+                le.preferredWidth = rectTransform.rect.width;
+                le.preferredHeight = rectTransform.rect.height;
+            }
+        }
+
+        // 3. Reparent to canvas root so it renders on top during drag without affecting layout
+        if (parentCanvas != null)
+        {
+            transform.SetParent(parentCanvas.transform, true);
+        }
+        transform.SetAsLastSibling();
+
         canvasGroup.blocksRaycasts = false;
-        Debug.Log($"{gameObject.name}: Begin dragging (corresponds to target {correspondingTargetIndex})");
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-
         if (multiTouchBlocked || Input.touchCount > 1)
-      {
-          // If multi-touch appears mid-drag, cancel drag and reset state
-          multiTouchBlocked = true;
-          canvasGroup.blocksRaycasts = true;
-          rectTransform.anchoredPosition = originalPosition;
-          Debug.Log($"{gameObject.name}: Drag cancelled due to multi-touch.");
-          return;
-      }
+        {
+            multiTouchBlocked = true;
+            CancelDragAndReturn();
+            return;
+        }
+
         if (parentCanvas != null)
         {
             rectTransform.anchoredPosition += eventData.delta / parentCanvas.scaleFactor;
         }
     }
-    public TMP_FontAsset poppins;
+
     public void OnEndDrag(PointerEventData eventData)
     {
-         if (multiTouchBlocked)
-      {
-          multiTouchBlocked = false;
-          isDraggingTouch = false;
-          canvasGroup.blocksRaycasts = true;
-          rectTransform.anchoredPosition = originalPosition;
-          Debug.Log($"{gameObject.name}: EndDrag after multi-touch blocked.");
-          return;
-      }
-        activityFocus = FindObjectOfType<ActivityFocus>();
-        // Check if ActivityFocus is available
-        if (activityFocus == null)
+        if (multiTouchBlocked)
         {
-            rectTransform.anchoredPosition = originalPosition;
-            Debug.LogError($"{gameObject.name}: Cannot drop - ActivityFocus is null!");
-         
+            multiTouchBlocked = false;
+            CancelDragAndReturn();
             return;
         }
 
-        // Check if this image corresponds to the currently focused target
-        int currentTargetIndex = activityFocus.GetCurrentTargetIndex();
-        if (currentTargetIndex != correspondingTargetIndex)
-        {
-            canvasGroup.blocksRaycasts = true;
-            rectTransform.anchoredPosition = originalPosition;
-            Debug.Log($"{gameObject.name}: Cannot drop - corresponds to target {correspondingTargetIndex}, but current target is {currentTargetIndex}");
-            return;
-        }
-
-        // Check if target already has a dropped text
-        if (targetImage != null && targetImage.transform.childCount > 1)
-        {
-            rectTransform.anchoredPosition = originalPosition;
-            Debug.Log("Dragging disabled: Target image already has a dropped text.");
-            return; // Prevent dragging if child count is greater than 1
-        }
         canvasGroup.blocksRaycasts = true;
-        Vector3 screenSpaceTargetPosition = RectTransformUtility.WorldToScreenPoint(Camera.main, targetImage.transform.position);
-        // Calculate distance in screen space
-       // Vector3 screenSpaceTargetPosition = RectTransformUtility.WorldToScreenPoint(Camera.main, targetImage.transform.position);
-        float distance = Vector3.Distance(transform.position, screenSpaceTargetPosition);
-        Vector3 screenSpaceDraggablePosition = RectTransformUtility.WorldToScreenPoint(Camera.main, transform.position);
-        Vector3 draggableWorldPos = rectTransform.position;
-        Vector3 targetWorldPos = targetImage.rectTransform.position;
-        //  float distance = Vector3.Distance(screenSpaceDraggablePosition, screenSpaceTargetPosition);
-        Debug.Log($"{gameObject.name}: Distance to target {correspondingTargetIndex}: {distance} (threshold: {dropDistanceThreshold})");
 
-        // Allow dropping only if within threshold and this is the correct target
-        if (distance <= dropDistanceThreshold && draggableText != null)
+        // If item has not been placed yet, attempt to drop into target
+        if (!isPlaced)
         {
-            // Create a copy of the text on the target
-            GameObject textCopy = Instantiate(draggableText.gameObject, targetImage.transform, false);
-            textCopy.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
-            textCopy.GetComponent<TMP_Text>().fontSize = 9f;
-         //   textCopy.GetComponent<TMP_Text>().font = poppins;
-            //textCopy.AddComponent<GetTranslation>();
-
-            // Notify ActivityFocus of a correct drop
-            activityFocus.OnImageDroppedCorrectly();
-            Debug.Log($"{gameObject.name}: Successfully dropped on target {correspondingTargetIndex}");
-        }
-        else
-        {
-            Debug.Log($"{gameObject.name}: Drop failed - too far from target {correspondingTargetIndex} (distance: {distance})");
-        }
-
-        // Always revert to original position
-        rectTransform.anchoredPosition = originalPosition;
-    }
-
-    public void ResetActivity()
-    {
-        foreach (GameObject target in targetImageItem)
-        {
-            foreach (Transform child in target.transform)
+            if (WeldingDragDropManager.Instance != null && WeldingDragDropManager.Instance.IsDragDropActive)
             {
-                Destroy(child.gameObject);
+                WeldingDragDropManager.TargetZone targetZone;
+                bool canDrop = WeldingDragDropManager.Instance.TryDropItem(this, eventData, out targetZone);
+
+                if (canDrop && targetZone != null)
+                {
+                    Transform container = (targetZone.textContainer != null) ? targetZone.textContainer : targetZone.dropArea.transform;
+
+                    if (container != null && draggableText != null)
+                    {
+                        // Successful Drop -> Instantiate text card into target zone
+                        GameObject textCopy = Instantiate(draggableText.gameObject, container, false);
+                        textCopy.name = $"{gameObject.name}_DroppedText";
+
+                        RectTransform copyRect = textCopy.GetComponent<RectTransform>();
+                        if (copyRect != null)
+                        {
+                            copyRect.anchoredPosition = Vector2.zero;
+                            copyRect.localScale = Vector3.one;
+                        }
+
+                        TMP_Text copyText = textCopy.GetComponent<TMP_Text>();
+                        if (copyText != null)
+                        {
+                            copyText.fontSize = instantiatedFontSize;
+                            copyText.color = Color.white;
+                            if (poppins != null) copyText.font = poppins;
+                        }
+
+                        textCopy.SetActive(true);
+
+                        // Rebuild layout of target if applicable
+                        if (container is RectTransform rt)
+                        {
+                            LayoutRebuilder.ForceRebuildLayoutImmediate(rt);
+                        }
+
+                        isPlaced = true;
+
+                        // Dim / grey out placed card
+                        if (graphicComponent == null) graphicComponent = GetComponent<Graphic>();
+                        if (graphicComponent != null)
+                        {
+                            Color c = graphicComponent.color;
+                            c.a = 0.4f;
+                            graphicComponent.color = c;
+                        }
+
+                        // Notify manager
+                        WeldingDragDropManager.Instance.OnItemSuccessfullyPlaced(this, targetZone.targetId);
+                    }
+                }
             }
         }
-        if (activityFocus != null)
+
+        // Return original item back to its exact home slot in original parent layout
+        ReturnToOriginalParent();
+    }
+
+    private void CancelDragAndReturn()
+    {
+        canvasGroup.blocksRaycasts = true;
+        ReturnToOriginalParent();
+    }
+
+    private void ReturnToOriginalParent()
+    {
+        if (originalParent != null)
         {
-            activityFocus.ResetActivityFocus();
+            transform.SetParent(originalParent, false);
+            transform.SetSiblingIndex(originalSiblingIndex);
+            transform.localPosition = Vector3.zero;
+
+            if (originalParent is RectTransform parentRt)
+            {
+                LayoutRebuilder.ForceRebuildLayoutImmediate(parentRt);
+            }
         }
-        else
+
+        if (placeholder != null)
         {
-            Debug.LogError($"{gameObject.name}: Cannot reset - ActivityFocus is null!");
+            Destroy(placeholder);
+            placeholder = null;
+        }
+
+        // Maintain dimmed visual state if already placed
+        if (isPlaced && graphicComponent != null)
+        {
+            Color c = graphicComponent.color;
+            c.a = 0.4f;
+            graphicComponent.color = c;
+        }
+    }
+
+    /// <summary>
+    /// Resets this draggable item back to initial draggable state.
+    /// </summary>
+    public void ResetActivity()
+    {
+        if (placeholder != null)
+        {
+            Destroy(placeholder);
+            placeholder = null;
+        }
+
+        if (originalParent != null && transform.parent != originalParent)
+        {
+            transform.SetParent(originalParent, false);
+            transform.SetSiblingIndex(originalSiblingIndex);
+            transform.localPosition = Vector3.zero;
+        }
+
+        isPlaced = false;
+
+        if (graphicComponent == null) graphicComponent = GetComponent<Graphic>();
+        if (graphicComponent != null)
+        {
+            Color c = graphicComponent.color;
+            c.a = 1.0f;
+            graphicComponent.color = c;
+        }
+
+        if (canvasGroup != null)
+        {
+            canvasGroup.blocksRaycasts = true;
+        }
+
+        if (transform.parent is RectTransform prt)
+        {
+            LayoutRebuilder.ForceRebuildLayoutImmediate(prt);
+        }
+    }
+
+    /// <summary>
+    /// Static utility to reset all DraggableImage instances in the scene.
+    /// </summary>
+    public static void ResetAllInScene()
+    {
+        DraggableImage[] allDraggables = FindObjectsOfType<DraggableImage>();
+        foreach (var draggable in allDraggables)
+        {
+            if (draggable != null)
+            {
+                draggable.ResetActivity();
+            }
         }
     }
 }

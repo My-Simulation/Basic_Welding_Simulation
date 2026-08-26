@@ -1,0 +1,981 @@
+`S1.1
+Module S1.1 — Discovery of Welding
+Three scenes: why humans needed permanent metal joining, a visual historical timeline of welding's evolution, and the formal definition of welding as a metallurgical process.
+Models doc: https://docs.google.com/document/d/1qyJrXirN4pVYV-s_SY03tySc-9aS9seGkLNRVoYTnJc/edit?usp=sharing
+
+HOOK ACTIVITY
+Graphic Description
+Voice over script [English]
+Let us discuss
+OST1: For thousands of years, builders faced a challenge: how do you join two pieces of metal permanently?
+Button: Next
+OST2: Bolts and rivets create mechanical joints — strong, but the parts can still be separated. 
+Button: Next
+
+
+
+OST3:  Adhesives bind surfaces together — but heat or stress can break the bond. 
+Button: Next
+
+
+i-text1: None of these create a true continuous piece of metal. 
+
+
+OST4: Welding solves this by doing something different: it melts the metals at the joint and fuses them into a single, continuous, inseparable piece.
+A welded joint is not two parts 'held together' — it is one part. 
+Button: Next
+
+Show two metal plates laying horizontal near to each other 
+
+
+OST 1 will be played on opening, along with VO1. In the opening model
+
+When the user clicks the Next button, OST2 and VO2 will play simultaneously. 
+
+Show both plates joined by bolt and rivets, also show bolt and rivets laying near to joined plates
+
+(Animation: Show both plates separating with removal of all bolts one by one)
+
+When the user clicks the Next button, OST3 and VO3 will play simultaneously. 
+
+
+(Animation: Show plates separating each other with removal of adhesives)
+
+Once the user has read OST3 and the VO3 is played, show itext1 with VO4  and allow the user to click on the next button.
+
+Show all three above joined and non joined plates together
+
+
+
+When the userr clicks the Next button, OST4 and VO5 will play simultaneously. 
+Once the user clicks the next button, show LOitext  with VO1.
+VO1-  For thousands of years, builders faced a challenge: how do you join two pieces of metal permanently?
+
+
+
+VO2: Bolts and Rivets can be used to join both but that can be separated again
+
+
+
+
+
+
+
+
+
+
+VO3: Adhesives can be used to bind both but can be separated easily
+
+
+
+
+
+
+
+VO4: None of these create a true continuous piece of metal.
+
+
+
+VO5: Bolts, rivets, clamps, adhesives — they join metal, but they don't fuse it. Welding melts both pieces at the joint and makes them one. That single insight changed how we build everything.
+LO itext:  In this simulation, we will learn about History of Welding, types of different welding processes, common components used in all processes and PPE Setup of a welder. 
+
+VO1- In this simulation, we will learn about History of Welding, types of different welding processes, their working principle, common components used in all processes and PPE Setup of a welder. 
+
+History of Welding
+Graphic Description
+Voice over script [English]
+History of Welding
+(OST): WELDING THROUGH TIME
+-3000 BC — Forge Welding
+Hammer-beaten metal joints used in ancient Egypt and Mesopotamia.
+-1800 — Electric Arc Discovered
+Sir Humphry Davy creates an electric arc between two carbon rods and conventional arc welding was pioneered by him.
+-1881 — First Arc Welding
+Auguste de Méritens welds lead battery plates using a carbon arc.
+-1900s — Oxy-Acetylene Welding
+Edmond Fouché's gas torch makes portable welding possible in the field.
+-1920s — SMAW (Stick Welding)
+Flux-coated metal electrodes make arc welding practical for industry.
+-1940s — GTAW & GMAW
+Gas-shielded welding enables precision work on aluminium and alloys.
+-Today — Laser, Plasma & Robotic Welding
+Automated and energy-beam processes used across aerospace and manufacturing. 
+Button: Continue
+Show the 2D models showing this journey
+
+After the hook activity, the normal screen will appear, where the 2D model of the journey of welding history will be shown with  VO1.
+Make sure to use transparent image of this
+Remove background of this image before using in simulation, check image in above link
+
+
+
+
+V01-  
+Welding didn't appear overnight. It began with a blacksmith's hammer three thousand years ago, jumped forward when electricity was harnessed in the 1800s, and has since evolved into the laser and robotic processes used in space technology today. Every welding method we learn traces back to one idea: use energy to fuse metal permanently.
+
+
+
+
+WHAT IS WELDING?
+Graphic Description
+Voice over script [English]
+
+(OST): What is Welding
+Welding is a fabrication process that permanently joins two or more pieces of metal by melting them together at the joint — typically with a heat source and often with a filler material added.
+Key characteristics:
+• Heat melts the base metals (and filler, if used) at the joint.
+• Molten metals flow together and mix.
+• On cooling, they solidify into a single, continuous piece.
+• The bond formed is metallurgical — the atoms of both pieces bond together.
+
+This is different from mechanical fastening:
+• Bolts, rivets, clamps → the parts stay separate; the fastener holds them.
+• Welding → the parts become ONE piece; no fastener involved.
+A well-made weld is as strong as — or stronger than — the base metal itself. 
+Button: Continue
+Visual Description:
+A close-up slow-motion animation of two steel pieces approaching each other. Their edges glow orange-white as heat is applied at the joint line. The molten edges flow together and merge — the glowing line slowly cools from orange to red to steel grey. A single solid piece remains. Three text labels animate in around the joint: 'HEAT SOURCE' (pointing to the arc/flame), 'MOLTEN POOL' (pointing to the fused liquid metal), 'METALLURGICAL BOND' (pointing to the cooled joint). The label 'ONE CONTINUOUS PIECE' appears below. 
+OST will be displayed . At the same time, VO1 will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+Video Link: https://drive.google.com/file/d/17uJAgqrlyh1YTmLhTG_IMlgt5q9ea5vI/view?usp=sharing
+Use same plates used in Hook activity and show them coming close to each other than join with welding
+VO 1: Welding isn't just gluing metal together. It creates a metallurgical bond — the atoms of both pieces fuse at the joint. When that weld cools, you don't have two pieces anymore. You have one.
+S1.2
+Module S1.2 — Types of Welding
+The Welding Family Tree — three major families (Arc, Gas, Resistance), their subtypes listed and briefly described, and a recap quiz.
+
+THE WELDING FAMILY TREE
+Graphic Description
+Voice over script [English]
+
+OST1: THE WELDING FAMILY TREE
+All welding processes can be grouped into families based on how they generate heat and how they join the metal.
+
+In this simulation, we cover three major families:
+
+• ARC WELDING
+  Heat source: Electric arc between electrode and workpiece.
+  Key question: How is the weld pool shielded from air?
+
+• GAS WELDING
+  Heat source: Combustion flame from burning fuel gas.
+  Key question: What gas mixture is burned?
+
+• RESISTANCE WELDING
+  Heat source: Electrical resistance (I²R heating) at the joint, combined with mechanical pressure.
+  Key question: Where exactly is the contact point?
+
+Each family has multiple subtypes — different ways of applying the same core principle. 
+Button: Continue
+After clicking Continue next screen should be Types of Welding, OST1 will be displayed . At the same time, VO1 will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+Add this image without background( remove background before adding using online tool)
+Image
+
+Note:
+VO 1: Three families, one principle. Arc welding uses an electric arc. Gas welding uses a flame. Resistance welding uses the heat generated by electrical resistance through the metal itself. Every welding process fits into one of these families.
+
+
+Arc Welding — Family Overview & Subtypes
+Graphic Description
+Voice over script [English]
+
+OST1: Arc Welding — Family Overview & Subtypes
+Definition: Uses an electric arc as the heat source. The arc forms between an electrode and the workpiece, reaching 3,500–6,500°C.
+
+SUBTYPES:
+
+SMAW — Shielded Metal Arc Welding (Stick Welding)
+  Consumable flux-coated electrode. Shielded by flux gas + slag. Manual. Most widely used globally.
+
+GMAW — Gas Metal Arc Welding (MIG Welding)
+  Consumable continuous wire electrode fed from a spool. Shielded by external inert/active gas. Semi-automatic.
+
+FCAW — Flux-Cored Arc Welding
+  Consumable tubular wire with flux inside. Shielded by flux and/or gas. Semi-automatic, high deposition rate.
+
+GTAW — Gas Tungsten Arc Welding (TIG Welding)
+  Non-consumable tungsten electrode. Separate filler rod added by hand. Gas-shielded. High precision, manual.
+
+SAW — Submerged Arc Welding
+  Consumable wire electrode submerged under granular flux blanket. Fully shielded. Automated/mechanized.
+
+PAW — Plasma Arc Welding
+  Non-consumable tungsten electrode. Arc constricted into a plasma jet through a nozzle. Gas-shielded. Precision. 
+Button: Continue
+After clicking Continue next screen should be Types of Welding (Arc Welding), OST1 will be displayed . At the same time, VO1 will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+Add this image without background( remove background before adding using online tool)
+Image
+VO 1: Arc welding is a whole family — six different processes, all using an electric arc, but each one handles the electrode and shielding differently. SMAW uses a coated stick. MIG uses a wire spool. TIG uses a non-consumable tungsten rod. Each has its own strengths and use cases.
+
+
+Gas Welding — Family Overview & Subtypes
+Graphic Description
+Voice over script [English]
+
+OST1: Gas Welding — Family Overview & Subtypes
+GAS WELDING — THE FAMILY
+
+Definition: Uses the heat of a combustion flame, produced by burning a fuel gas mixed with oxygen or air, to melt the base metal and filler rod.
+
+SUBTYPES:
+
+OAW — Oxy-Acetylene Welding
+  Fuel: Acetylene (C₂H₂) + Oxygen. Flame temp: ~3,500°C. The most common gas welding process.
+  Used for: thin sheet metal, pipe welding, brazing, cutting, and heating.
+  Produces three flame types: neutral (balanced), carburising (excess fuel), oxidising (excess O₂).
+
+Air-Acetylene Welding
+  Fuel: Acetylene + air (no separate oxygen cylinder). Lower flame temperature (~2,300°C).
+  Used for: plumbing, soldering, light brazing — not for thick structural metals.
+
+Oxy-Hydrogen Welding
+  Fuel: Hydrogen (H₂) + Oxygen. Very clean flame — combustion product is only water vapour.
+  Used for: platinum jewellery, lead welding, underwater cutting — where carbon contamination must be avoided. 
+Button: Continue
+After clicking Continue next screen should be Types of Welding (Gas Welding), OST1 will be displayed . At the same time, VO1 will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+Add this image without background( remove background before adding using online tool)
+Image
+VO 1: Gas welding burns a fuel gas to create the heat — no electricity needed. Oxy-acetylene is the workhorse of this family, reaching 3,500 degrees at the inner cone. It's portable, versatile, and still widely used for thin metal, pipe work, and heating applications.
+
+
+Resistance Welding — Family Overview & Subtypes
+Graphic Description
+Voice over script [English]
+
+OST1: THE WELDING FAMILY TREE
+RESISTANCE WELDING — THE FAMILY
+
+Definition: Uses electrical resistance at the contact point between two workpieces, combined with mechanical pressure, to generate heat and fuse the metal. No filler material needed — pressure forces the molten surfaces together.
+
+SUBTYPES:
+
+RSW — Resistance Spot Welding
+  Two copper electrodes press sheets together and pass current → heat builds at the contact → a 'nugget' of fused metal forms. Creates individual spot welds.
+  Used for: automotive body panels, sheet metal fabrication.
+
+RSEW — Resistance Seam Welding
+  Wheel-shaped electrodes roll continuously along the joint, creating overlapping spot welds forming a sealed seam.
+  Used for: fuel tanks, pipes, airtight containers.
+
+Projection Welding
+  One workpiece has stamped raised projections (bumps). Current concentrates at projections — they collapse under pressure and fuse.
+  Used for: nuts, bolts, and fasteners welded onto sheet metal.
+
+Flash Butt Welding
+  Two ends are brought together under current — arcing and 'flashing' heats the surfaces — then pressed together under high force.
+  Used for: railway rails, wire joining, chain links. 
+Button: Continue
+
+After clicking Continue next screen should be Types of Welding (Resistance Welding), OST1 will be displayed . At the same time, VO1 will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+Add this image without background( remove background before adding using online tool)
+Image
+VO 1: Resistance welding doesn't need an arc or a flame — it uses the resistance of the metal itself to generate heat, exactly where the two pieces touch. A bolt of current, a squeeze of pressure, and the joint is made in milliseconds. That's how every car door panel is assembled.
+
+ 
+S1.2.5  S1.2.5  Recap Checkpoint — Classify the Welding Process
+ 
+🎬  VISUAL / ANIMATION DESCRIPTION
+Interactive quiz screen. Six process names appear as draggable cards:
+• SMAW, MIG (GMAW), Spot Welding (RSW), TIG (GTAW), Oxy-Acetylene (OAW), Seam Welding (RSEW)
+Three 'drop zone' boxes labelled:
+• ARC WELDING (orange glow box)
+• GAS WELDING (blue glow box)
+• RESISTANCE WELDING (green glow box)
+On correct drop: card snaps in with a click and glow. On incorrect: card bounces back with red flash. On complete: full family tree fills in with all cards in place.
+ 
+📋  ON-SCREEN TEXT
+CLASSIFY THE WELDING PROCESS
+ 
+Drag each process into its correct welding family.
+ 
+ARC WELDING → uses electric arc as heat source
+GAS WELDING → uses combustion flame as heat source
+RESISTANCE WELDING → uses I²R resistance + pressure
+ 
+Processes to classify:
+• SMAW (Stick Welding)
+• GMAW (MIG Welding)
+• GTAW (TIG Welding)
+• OAW (Oxy-Acetylene Welding)
+• RSW (Spot Welding)
+• RSEW (Seam Welding)
+ 
+[Fail hint] Think about what creates the heat in that process — is it an electrical arc in open air, a burning gas flame, or resistance heating through contact pressure?
+ 
+🎙  VO SCRIPT
+Let's check your understanding before we go deeper. Drag each welding process into its family. Think about how the heat is generated — that tells you the family.
+
+S1.3
+Module S1.4 — Common Components Across All Welding Types
+Six conceptual components that appear in every welding process — heat source, base metal, filler material, shielding mechanism, power/fuel supply, and joint design. One scene per component, plus a recap quiz.
+
+
+Introduction — Six Elements Every Weld Has
+Graphic Description
+Voice over script [English]
+
+OST1: SIX ELEMENTS IN EVERY WELDING PROCESS
+
+No matter which welding process is used — SMAW, MIG, oxy-acetylene, spot welding — every weld involves these six elements:
+
+1. HEAT SOURCE
+   How the energy to melt the metal is delivered.
+
+2. BASE METAL (WORKPIECE)
+   The material being joined — its type, thickness, and condition matter.
+
+3. FILLER MATERIAL
+   Added metal to fill the joint (absent in some processes — called autogenous welding).
+
+4. SHIELDING MECHANISM
+   Protection of the molten pool from atmospheric contamination.
+
+5. POWER / FUEL SUPPLY
+   The energy source that drives the heat — electricity, gas, or mechanical force.
+
+6. JOINT DESIGN
+   The geometry of how the two pieces are prepared and positioned before welding.
+
+Understanding these six elements lets you understand any welding process — even one you haven't seen before. 
+Button: Continue
+
+After clicking Continue next screen should be How SIX ELEMENTS IN EVERY WELDING PROCESS, OST1 will be displayed . At the same time, VO1 will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+A hexagonal diagram with 'THE WELD' at the centre. Six hexagonal cells radiate outward, each with an icon:
+1. Heat Source (flame / arc / resistance icon)
+2. Base Metal / Workpiece (steel plate icon)
+3. Filler Material (rod / wire icon)
+4. Shielding Mechanism (gas cloud / flux icon)
+5. Power / Fuel Supply (machine / cylinder icon)
+6. Joint Design (butt joint / T-joint icon)
+As each cell is introduced in the VO, it glows and expands briefly. The visual communicates: 'Regardless of which welding process you use — these six elements are always present (or deliberately absent for a reason).'
+
+Use this image after removing background 
+VO 1: Every welding process — no matter how different it looks — relies on the same six elements. Learn these six, and you'll be able to make sense of any welding method you encounter, from a stick electrode to a laser beam.
+
+
+Element 1 — Base Metal (Workpiece)
+Graphic Description
+Voice over script [English]
+
+OST1: BASE METAL: MATERIAL TYPES 
+The base metal is the material being joined. Its material type determines which welding process, current, and filler are compatible. 
+
+MATERIAL TYPES 
+- Carbon steel (mild steel) — the most commonly welded material; compatible with most welding processes without special precautions. 
+
+- Stainless steel — requires special electrodes and shielding gas to prevent contamination and preserve corrosion resistance. 
+
+- Aluminium — requires AC current (GTAW) or MIG with inert gas, due to its oxide layer and high thermal conductivity. 
+
+- Cast iron — requires pre-heating before welding to prevent cracking, due to its brittleness and high carbon content. 
+Button: Continue
+After clicking Continue next screen should be How BASE METAL: MATERIAL TYPES, OST1 will be displayed . At the same time, VO1 will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+Visual / Animation description
+A series of animated metal sample blocks rotating in sequence, each with a distinct surface finish: dull grey mild steel, brushed silver stainless steel with a slight sheen, matte silvery-white aluminium, and dark rough-textured cast iron. Each block briefly surfaces a small distinguishing icon beneath it — stainless steel gets a shielding-gas halo icon, aluminium gets an AC current waveform icon, cast iron gets a pre-heat flame icon — visually tying the material to what it demands from the welder. 
+
+
+VO 1: Every material behaves differently under heat. Before striking an arc, the welder needs to know exactly what metal they're working with."
+OST 2: Types of Joint
+
+The joint type describes how two pieces of base metal are positioned 
+relative to each other before welding. Joint geometry affects 
+accessibility, strength, and technique.
+
+FIVE STANDARD JOINT TYPES (common to all welding processes)
+- Butt joint — plates placed edge-to-edge. Used in: pipes, 
+  structural beams.
+- Lap joint — one plate overlaps another. Used in: sheet metal, 
+  lightweight structures.
+- T-fillet joint — one plate perpendicular to another. Used in: 
+  beams, brackets, frames.
+- Corner joint — two plates meet at a right angle. Used in: 
+  box sections, frames.
+- Edge joint — two parallel plates, welded at the top edge. 
+  Used in: thin sheet, tanks.
+Button: Continue
+
+
+
+
+
+
+
+
+
+After clicking Continue next screen should be Types of Joint, OST2 will be displayed . At the same time, VO will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+Animation: Click on each label, show separate metal plates, plates move in exact position, welding perform on plates and joint become
+
+Note: Use buttons of different joints and show welding on each joint
+VO: The same weld looks completely different depending on how the two plates meet — that's what a joint type defines. 
+OST: WELDING POSITIONS
+
+The welding position describes the orientation of the joint in space 
+during welding. Position affects difficulty, how gravity influences 
+the weld pool, and the skill required.
+
+WELDING POSITIONS
+- 1G — Flat: joint lies horizontal, welded from above. Easiest 
+  position — gravity helps hold the pool in place.
+- 2G — Horizontal: joint is vertical, weld progresses 
+  horizontally. Gravity begins pulling the pool downward.
+- 3G — Vertical: joint is vertical, weld progresses up or down. 
+  Requires controlling a pool gravity constantly pulls on.
+- 4G — Overhead: joint is horizontal, welded from below looking 
+  up. Hardest position — gravity works directly against the welder.
+Button: Continue
+
+After clicking Continue next screen should be WELDING POSITIONS, OST will be displayed . At the same time, VO will be played. Once the user finishes reading the OST and the VO completes, The Continue button will appear.
+
+
+
+
+
+
+
+
+VO: Position changes everything — the exact same joint gets dramatically harder to weld the moment gravity starts working against you. 
+
+
+Element 2 — Heat Source
+Graphic Description
+Voice over script [English]
+
+OST1: ELEMENT 1 — HEAT SOURCE
+
+The heat source is what melts the base metal (and filler, if used) to create the weld pool.
+
+Every welding process must deliver enough heat to exceed the melting point of the base metal.
+  • Mild steel melts at ~1,370°C
+  • Stainless steel melts at ~1,400–1,530°C
+  • Aluminium melts at ~660°C
+
+The three heat source types:
+
+ELECTRIC ARC
+  Sustained plasma discharge. Temperature: 3,500–6,500°C.
+  Used in: SMAW, GMAW, GTAW, FCAW, SAW, PAW.
+  Advantage: Highly controllable. Adjustable amperage = adjustable heat input.
+
+COMBUSTION FLAME
+  Chemical burning of fuel gas. Temperature: up to 3,500°C (OAW inner cone).
+  Used in: OAW, air-acetylene, oxy-hydrogen welding.
+  Advantage: Portable. No electrical connection needed.
+
+ELECTRICAL RESISTANCE (I²R)
+  Heat generated at contact interface by current flow. Highly localised.
+  Used in: RSW, RSEW, Projection, Flash Butt welding.
+  Advantage: No filler needed. Extremely fast cycle time. 
+
+Three side-by-side animated 3D model panels, each showing a different heat source:
+PANEL 1: Arc Welding — ARC: An electric arc glowing between electrode tip and steel plate. Label: 'ARC — 3,500–6,500°C. Source: electrical energy → plasma arc.'
+PANEL 2: Gas Welding — FLAME: An oxy-acetylene torch flame. Label: 'FLAME — up to 3,500°C. Source: chemical combustion of fuel gas + oxygen.'
+PANEL 3 — RESISTANCE: A spot welding electrode stack with glowing nugget at the interface. Label: 'RESISTANCE — localised I²R heat. Source: electrical current through contact resistance.'
+Below all three panels: a thermometer-style graphic showing relative temperatures, with ALL THREE above the melting point of structural steel (~1,370°C for mild steel).
+Arc
+
+Show this model with labels in Section 1 of Heat Source that is Electric Arc
+
+VO 1: The heat source is the heart of any welding process. It has to get hot enough to melt the metal — but ideally no hotter than needed, or you risk warping the surrounding material. Arc, flame, or resistance — each one delivers that heat differently, with different levels of control, portability, and speed.
+Labels: 
+Electric ARC
+Electrode Tip
+Arc Core
+Arc Envelope
+Weld Pool
+COMBUSTION FLAME
+Inner cone
+Reducing Zone
+Outer flame
+Weld Pool
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resistance
+Electrode Tip
+Weld Nugget
+Heat affected zone
+Base metal
+Flame
+
+
+
+
+
+
+
+
+
+
+Resistance
+
+
+
+
+
+
+Element 3 — Power & Fuel Supply
+Graphic Description
+Voice over script [English]
+
+OST: POWER & FUEL SUPPLY: ARC WELDING
+
+The power supply is what drives the heat source. It must be:
+- Sufficient — powerful enough to melt the base metal at the 
+  required rate.
+- Controllable — adjustable so the welder can match heat input to 
+  material thickness.
+- Safe — stored and handled correctly to prevent accidents.
+
+ARC WELDING — WELDING MACHINE
+- Input: 230V or 415V AC mains (or a generator in the field).
+- Output: Controlled DC or AC welding current, typically 20–400A.
+- Machine types: Transformer (AC output), Rectifier (DC output), 
+  Inverter (lightweight, DC output).
+- Key control: Amperage dial — increasing amperage increases 
+  heat input.
+- Polarity: DCEP (electrode positive) or DCEN (electrode negative) 
+  — affects penetration and deposition.
+Check model for ARC welding power source model
+
+Labels: 
+Front Panel — Controls (learner-interactive)
+Amperage dial — sets welding current, typically 20–400A range
+Polarity selector switch — AC / DCEP (electrode positive) / DCEN (electrode negative)
+Power ON/OFF switch
+Power indicator LED — confirms machine is energized
+Ammeter / current display — shows real-time output current (only on machines with digital or analog readout; many basic transformer units skip this)
+Thermal overload / overheat indicator lamp — flags when the machine has exceeded its duty cycle and needs to cool down
+Rear/Side — Connections (learner-interactive)
+Mains input socket/cable — 230V single-phase or 415V three-phase AC input, depending on machine size
+Electrode cable output terminal — where the cable to the electrode holder connects
+Ground/work cable output terminal — where the cable to the ground clamp connects
+Polarity marking on terminals — (+) and (−), critical since these determine DCEP vs DCEN regardless of the front-panel switch position
+Cooling fan/vents — especially relevant on inverter and rectifier types, which need active cooling
+Body — Informational (not interactive, but worth labeling for realism)
+Nameplate/rating plate — stamped with input voltage, output current range, duty cycle rating (e.g., "60% @ 200A"), insulation class, and weight
+Machine type label — Transformer / Rectifier / Inverter, since this determines AC-only vs DC-capable output
+Carrying handle
+Earth/ground symbol on the chassis — confirms the machine body itself is grounded, separate from the workpiece ground clamp
+
+
+VO: Arc welding runs on electricity — a machine converts mains power into a controlled current, and the amperage dial is the welder's main lever over heat input.
+OST: POWER & FUEL SUPPLY: GAS WELDING
+
+Gas welding runs on stored chemical energy in pressurized cylinders, 
+regulated down to a safe, controllable working pressure.
+
+GAS WELDING — GAS CYLINDERS
+- Fuel gas (acetylene): Stored in porous-filled cylinders at 
+  ~15 bar. Yellow cylinder (Indian standard).
+- Oxygen: Stored as compressed gas at ~150 bar. Black cylinder 
+  (Indian standard).
+- Regulators reduce cylinder pressure down to working pressure 
+  at the torch.
+- Key safety rule: Never use acetylene above 1 bar working 
+  pressure — explosion risk.
+
+Two gas cylinders standing side by side, connected via hoses and regulators to a torch — a yellow cylinder labeled acetylene and a black cylinder labeled oxygen (Indian standard color coding). Each regulator is shown stepping down from a high cylinder-storage pressure to a lower working pressure, visualized as a gauge needle dropping from a red high-pressure zone to a green working-pressure zone. A small warning icon flashes on the acetylene line above 1 bar, illustrating the explosion-risk safety rule.
+
+Labels:
+Cylinders & Valves
+Oxygen cylinder — black (Indian standard), stores compressed oxygen at ~150 bar
+Acetylene cylinder — yellow/maroon (Indian standard), porous-mass filled, stored at ~15 bar
+Cylinder valve (on top of each cylinder) — opens/closes gas flow from the cylinder itself; acetylene cylinders often need a cylinder key to open, kept on the valve while in use for quick emergency shutoff
+Regulators (one per cylinder — this is the "power control" equivalent)
+High-pressure gauge — shows remaining pressure/contents inside the cylinder
+Low-pressure (working pressure) gauge — shows the reduced pressure being delivered to the hose
+Pressure adjustment screw/knob — sets the working pressure (this is the learner-interactive control, closest equivalent to the arc machine's amperage dial)
+Regulator body — screws directly onto the cylinder valve outlet
+Hoses
+Oxygen hose — blue, right-hand threaded fittings
+Acetylene hose — red, left-hand threaded fittings (fittings also have a notched groove machined in, so a welder can identify acetylene by feel alone — worth including as a detail callout, since it's a genuine safety design feature)
+Flashback arrestors — inline safety devices preventing flame from traveling backward into the hose/cylinder; ideally fitted at both the regulator end and the torch end
+Torch
+Torch handle/body — where both hoses connect
+Oxygen control valve (on torch) — fine flame adjustment, separate from the cylinder valve
+Acetylene control valve (on torch) — same, for the fuel gas side
+Mixer chamber (inside the torch) — where oxygen and acetylene actually mix before combustion
+Torch tip/nozzle — interchangeable, sized by number depending on metal thickness; this is where the flame forms
+VO: Gas welding carries no electricity at all — its energy is stored chemically in two cylinders, and the regulator's job is to bring that down to a safe working pressure
+OST: POWER & FUEL SUPPLY: RESISTANCE WELDING
+
+Resistance welding runs on an extreme, very brief pulse of current 
+— the opposite profile from arc or gas welding's steady supply.
+
+RESISTANCE WELDING — HIGH-AMPERAGE TRANSFORMER
+- Current: 1,000–100,000 A (very high).
+- Voltage: 1–25 V (very low).
+- Energy delivered in milliseconds — a short, timed pulse 
+  controlled by the machine.
+- The high current + contact resistance = the nugget.
+
+CRITICAL SAFETY NOTE
+These power sources are NOT interchangeable. You cannot run an arc 
+welder off gas cylinders, and a standard arc welder cannot provide 
+the extremely high, low-voltage current pulses needed for resistance 
+spot welding. Each welding family requires its own dedicated, 
+specialized energy supply to work safely and effectively.
+
+
+
+Use this image 
+
+VO: Resistance welding flips the formula — massive current, almost no voltage, delivered in a pulse measured in milliseconds. And that's the real lesson across all three: swap the power supply, and none of these processes work at all.
+
+
+Element 5 — Shielding Mechanism
+Graphic Description
+Voice over script [English]
+
+OST:  SHIELDING MECHANISM: FLUX SHIELDING
+
+WHY SHIELDING IS CRITICAL
+Molten metal is chemically reactive. At welding temperatures, 
+atmospheric oxygen reacts with the metal, forming oxides. 
+Atmospheric nitrogen dissolves in, causing porosity (gas pores in 
+the weld). An unshielded weld pool produces a weak, porous, 
+contaminated joint.
+
+Shielding keeps the atmosphere away from the molten pool until 
+it solidifies.
+
+FLUX-BASED SHIELDING (SMAW, FCAW, SAW)
+- The flux (coating, core, or granular blanket) burns under arc 
+  heat, releasing a shielding gas cloud and forming a liquid slag 
+  layer over the pool.
+- Slag must be chipped off after welding.
+
+Visual / Animation description
+Animated cutaway of an SMAW electrode tip burning: the flux coating visibly burns away as the arc melts it, producing a shielding gas cloud that pushes outward around the arc, while a liquid slag layer simultaneously forms and spreads across the top of the molten pool. Two labels appear as each effect happens: "Shielding gas from flux" (pointing to the gas cloud) and "Slag layer — blocks atmospheric contact" (pointing to the pool's surface coating).
+
+VO: Shielding is what stands between a good weld and a bad one — the moment metal melts, it wants to react with the air. Flux-based shielding solves that by burning a gas cloud over the pool as it welds
+OST:  SHIELDING MECHANISM: GAS SHIELDING
+
+GAS SHIELDING (GMAW/MIG, GTAW/TIG, PAW)
+- An external cylinder supplies shielding gas through the 
+  torch/nozzle, blanketing the pool.
+- Common gases: Argon (inert, precision), CO₂ (active, deeper 
+  penetration), Ar+CO₂ mix.
+- No slag — cleaner finish.
+Visual / Animation description
+A gas nozzle directing a steady, visible stream of shielding gas downward over the weld pool as the torch travels along the joint, the gas flow rendered as a translucent blue-tinted envelope surrounding the arc and pool. Label: "Inert gas (Argon/CO₂) blankets the weld pool." A quick comparison beat shows the bead surface finishing clean and shiny, with no slag layer forming — visually distinct from Section 4A's slag-covered result. 
+
+VO: External gas does the same job flux does, just from the outside — a constant stream blanketing the pool from a cylinder, with no slag left behind to clean up.
+OST: SHIELDING MECHANISM: PRESSURE SHIELDING
+
+PRESSURE SHIELDING (Resistance Welding)
+- The molten nugget forms inside the metal stack, enclosed under 
+  electrode pressure.
+- No exposure to atmosphere — no external shielding needed.
+- No slag, no shielding gas required.
+
+KEY RULE
+If shielding fails, the weld fails. Always.
+Visual / Animation description
+Copper electrode faces squeezing a metal stack under pressure, with the molten nugget forming entirely enclosed inside the sandwiched sheets — no visible gas, flame, or slag anywhere in frame. Label: "Contact pressure excludes air — no external shielding needed." The scene then splits into a side-by-side comparison overlay: on the left, a properly shielded weld bead with a smooth, uniform surface; on the right, an unshielded weld bead where visible porosity pits and oxide inclusions form in real time as the metal cools, labeled "Contaminated weld — FAIL" in red.
+
+VO: Resistance welding avoids the problem entirely, by never exposing the nugget to air in the first place. But the lesson holds for every method here — remove the shielding, and you'll see porosity and oxide contamination instantly.
+
+
+
+S1.4
+Module S1.5 — PPE: Hazards, Equipment, and Interactive Setup
+Six scenes: the welding hazard landscape, one scene per PPE item (helmet, gloves, apron, boots), and a learner-interactive PPE dress-up sequence with correct-order enforcement and fail states.
+
+
+Why PPE Matters — Welding Hazards Overview
+Graphic Description
+Voice over script [English]
+
+OST: WELDING HAZARDS — WHAT YOU'RE PROTECTING AGAINST
+
+Welding creates five categories of hazard simultaneously:
+
+1. ULTRAVIOLET & INFRARED RADIATION (Arc Flash)
+   The electric arc emits intense UV and IR radiation.
+   Without protection: arc eye (photokeratitis) — painful eye inflammation — can occur after just 1–2 seconds of exposure. Long-term: cataracts and permanent vision damage.
+
+2. MOLTEN SPATTER
+   Droplets of molten metal thrown from the weld pool.
+   Temperature: up to 1,600°C. Can cause deep burns to skin and ignite clothing.
+
+3. WELDING FUMES
+   Vaporised metal oxides, flux gases, and coating combustion products.
+   Short-term: dizziness, irritation. Long-term: serious lung disease (siderosis, manganism).
+
+4. HOT SLAG FRAGMENTS
+   During chipping and wire brushing, hot slag pieces shatter and fly outward.
+   Can penetrate regular footwear or embed in unprotected eyes.
+
+5. ELECTRIC SHOCK
+   From damaged cables, wet conditions, or accidental contact with live parts.
+   Can cause cardiac arrest at relatively low voltages in certain conditions.
+
+PPE does not eliminate these hazards. It protects the welder while the hazard is present.
+Show the following 3D models in screen:A trainee avatar, Welding Helmet, Gloves, Welding Apron, Safety Boots, 
+
+VO: Welding produces five serious hazards simultaneously — and they're all active the moment the arc strikes. Arc flash can damage your eyes in seconds. Spatter burns through clothing. Fumes damage your lungs over time. There is no 'safe' welding without PPE. Every item serves a specific purpose against a specific hazard.
+
+
+PPE Item 1 — Welding Helmet
+Graphic Description
+Voice over script [English]
+
+OST: PPE ITEM 1 — WELDING HELMET
+
+Purpose: Protects eyes and face from:
+  • Arc flash (UV/IR radiation)
+  • Molten spatter and spark impact
+  • Slag fragment impact
+
+KEY COMPONENTS:
+
+Outer shell
+  Hard, heat-resistant shell (polycarbonate or fibreglass) deflects spatter and fragments.
+
+Filter lens / Auto-darkening lens (ADL)
+  Shade rating: a number indicating how much radiation is blocked.
+  • Shade 9–10: Gas welding, plasma cutting.
+  • Shade 11–12: SMAW (standard), MIG/TIG low amperage.
+  • Shade 13–14: High-amperage SMAW, heavy MIG.
+  Rule: Higher amperage = darker shade required.
+
+  Auto-darkening lens (ADL): Reacts in <1/25,000 second. Allows clear vision before the arc strikes — switches dark the instant the arc starts. Safer and more practical than passive (fixed-shade) lenses.
+
+Headgear / Ratchet
+  Must fit snugly on the head — no gaps at the brow or cheeks.
+  A loose helmet can shift during overhead welding, exposing the eyes.
+
+HOW TO WEAR:
+  1. Adjust the headband so the helmet sits flat on the forehead.
+  2. Flip the lens to the open (lifted) position.
+  3. Position yourself on the joint.
+  4. Nod or flip the helmet down before striking the arc.
+  5. Never look at the arc with an unprotected eye — even briefly.
+A 3D view of a welding helmet rotating slowly. Close-up annotations animate in on each feature:
+• OUTER SHELL — label: 'Polycarbonate/fibreglass shell. Blocks UV, IR, and physical impact.'
+• LENS/FILTER — label: 'Auto-darkening or passive filter. Shade 9–14 (darker = more arc radiation blocked). Shade 11 standard for SMAW.'
+• HEADGEAR / RATCHET — label: 'Adjustable headband. Secure but comfortable fit. Must not move during welding.'
+• FLIP-FRONT (for auto-darkening) — label: 'Auto-darkening lens: reacts in <1/25,000 second to arc-on event.'
+Second animation: comparison of PASSIVE lens (always dark — welder must flip up to see) vs. AUTO-DARKENING lens (clear in ambient light, darkens instantly when arc strikes).
+
+
+Show all 4 showed labels
+
+
+VO: The welding helmet is your primary defence against arc flash — the most immediate danger in welding. The filter lens shade must match your amperage. Auto-darkening lenses make this easier — they're clear until the arc strikes, then darken in a fraction of a millisecond. A helmet that fits poorly is as dangerous as not wearing one at all.
+
+
+PPE Item 2 — Welding Gloves
+Graphic Description
+Voice over script [English]
+
+OST: PPE ITEM 2 — WELDING GLOVES (Gauntlets)
+
+Purpose: Protects hands and lower forearms from:
+  • Molten spatter burns
+  • Conducted heat from electrode holder
+  • Radiant heat from the arc and hot metal
+  • Incidental contact with hot workpieces
+
+KEY FEATURES:
+
+Material
+  Genuine leather (cowhide, goatskin, or split leather). Never synthetic — synthetic materials melt and stick to skin.
+
+Gauntlet cuff
+  Extended cuff protects the wrist and lower forearm. The cuff must overlap the sleeve of the jacket/apron — no skin gap allowed.
+
+Insulated lining
+  Multi-layer interior insulates conducted heat. The electrode holder and cable get warm during long welding sessions.
+
+Fit and dexterity
+  Gloves should fit snugly but allow enough finger movement to control the electrode holder and adjust electrode angle.
+  Too loose = reduced control. Too tight = restricted circulation and fatigue.
+
+HOW TO WEAR:
+  1. Ensure no holes, worn spots, or missing seams before putting on.
+  2. Pull gloves fully on — gauntlet cuff over the jacket/sleeve, no exposed wrist.
+  3. Check that both gloves are secure before picking up the electrode holder.
+  4. Remove only after the electrode and workpiece have cooled — hot metal looks the same as cold metal.
+
+DO NOT use: household work gloves, rubber gloves, or thin cotton gloves for welding.
+
+
+Show only both gloves without any label
+
+
+VO: Welding gloves are leather for a reason — leather doesn't melt. The gauntlet cuff is long for a reason — spatter targets every gap in your PPE. Wear them fully on, cuff over the sleeve, every time before picking up the electrode holder. And remember: hot metal doesn't glow in ordinary light — always assume the workpiece is hot.
+
+
+PPE Item 3 — Welding Apron
+Graphic Description
+Voice over script [English]
+
+OST: PPE ITEM 3 — WELDING APRON / JACKET
+
+Purpose: Protects the body (chest, torso, upper legs) from:
+  • Molten spatter impact and burn-through to clothing/skin
+  • Radiant heat from the arc and workpiece
+  • Incidental contact with hot metal surfaces
+
+TYPES:
+
+Leather Apron (most common for ITI / workshop use)
+  Covers the front of the body from chest to mid-thigh.
+  Worn over regular work clothing — adds a spatter-proof barrier.
+
+Leather Jacket
+  Full sleeve coverage. Required for overhead welding positions (3G/4G) where spatter falls upward onto arms and shoulders.
+
+KEY FEATURES:
+  • Material: Chrome-tanned cowhide or heavy split leather. Minimum 1.5 mm thickness.
+  • Fire-resistant: Leather does not ignite from welding spatter.
+  • Coverage: Must overlap with gloves (no bare wrist skin exposed) and trouser top (no bare waist skin exposed).
+
+HOW TO WEAR:
+  1. Check for burn-through holes or cracked leather before wearing.
+  2. Hang the neck strap over the head — bib positioned high on the chest.
+  3. Tie the waist straps firmly behind — apron must lie flat against the body.
+  4. Ensure bib is high enough to cover the collar gap.
+  5. For overhead welding: switch to a full jacket with sleeves.
+
+Do not use: synthetic fabric aprons — they melt on spatter contact.
+ 
+
+
+
+A full-length leather apron shown on the avatar from front and side. Annotation callouts:
+• BIB (chest panel) — label: 'Covers chest from collar to waist. Blocks spatter from pooling on clothing at the collar.'
+• BODY PANELS — label: 'Full front coverage. Leather or heavy canvas. Spatter-resistant and heat-reflective.'
+• NECK STRAP — label: 'Hangs securely from the neck. Must not gap at the sides.'
+• LEG LENGTH — label: 'Apron extends to mid-thigh minimum. Longer for 3G/4G overhead welding.'
+Second panel: side-by-side of leather apron vs. full leather jacket — text: 'Apron: standard for flat/horizontal welding. Jacket: recommended for 3G/4G overhead welding where spatter falls onto the shoulders and arms.'
+
+
+Show the following labels:
+Chest Pocket
+Large Waist pocket
+VO: The apron is your body's shield. Spatter from the weld pool can reach temperatures of over 1,500 degrees — and it's looking for any gap in your protection. Leather reflects and absorbs it. For flat position welding an apron is sufficient; for overhead, where gravity works against you and spatter falls upward, a full leather jacket with sleeves is the correct choice.
+
+
+PPE Item 4 — Safety Boots
+Graphic Description
+Voice over script [English]
+
+OST: PPE ITEM 4 — SAFETY BOOTS
+
+Purpose: Protects feet and ankles from:
+  • Falling metal plates, clamps, and equipment (crush/impact)
+  • Hot slag fragments from chipping operations
+  • Molten metal spatter at floor level
+  • Electrical conductance (non-conductive soles)
+
+KEY FEATURES:
+
+Steel toe cap
+  Meets IS 15298 / EN ISO 20345 impact resistance standard (200 joule rating).
+  Protects toes from falling workpieces and equipment.
+
+Leather upper (full-height)
+  Full grain leather — spatter-resistant, does not melt or ignite.
+  Must be ankle-height or higher — no low-cut shoes. Hot slag falls downward; a low shoe collar allows it to enter.
+
+Heat-resistant sole
+  Non-slip grip. Rated for contact heat resistance — does not transfer heat from the floor to the foot.
+
+Non-conductive
+  Insulates against electrical shock from floor or workpiece contact.
+
+HOW TO WEAR:
+  1. Lace fully — no loose laces (trip hazard near rotating equipment).
+  2. Tuck trouser legs outside the boot collar, not inside — slag runs down trouser legs and may pool inside the boot if tucked.
+  3. Inspect for burn holes or worn soles before each session.
+
+DO NOT use: Canvas shoes, sports shoes, sandals, or rubber-soled shoes without heat resistance.
+ 
+
+
+
+Show Boots 3D models 
+
+VO: Safety boots are non-negotiable in the welding shop. A steel plate falling from table height can crush unprotected toes. A hot slag fragment from chipping can burn through a canvas shoe in under a second. The leather upper stops spatter cold — and the ankle height makes sure hot material has nowhere to enter. Always tuck trouser legs outside the boot collar, not inside.
+
+
+PPE Item 4 — Full Setup
+Graphic Description
+Voice over script [English]
+
+OST: PPE DRESS-UP — GET READY TO WELD
+
+Equip your PPE in the correct order before striking the arc.
+
+Correct order:
+  Step 1: Safety Boots — always first. Never walk around the welding area without boots.
+  Step 2: Apron — tie securely. Bib up to the collar. No gaps at the sides.
+  Step 3: Gloves — pull fully on. Gauntlet cuff over the jacket/sleeve.
+  Step 4: Helmet — position on head, headband adjusted. Lens in the down position.
+
+✓ Boots checked
+✓ Apron checked
+✓ Gloves checked
+✓ Helmet checked
+
+[FAIL — Missing helmet]
+WARNING: Arc flash exposure without helmet protection.
+Arc eye (photokeratitis) causes severe pain, tearing, and temporary blindness within hours of exposure. Always gear up completely before approaching the arc.
+
+[COMPLETE]
+PPE fully equipped. You are ready to approach the welding station.
+Remember: PPE must be checked before every session — not just the first time.
+ 
+
+
+
+Full-screen interactive scene. A trainee avatar (M16) stands in the centre in normal workshop clothes — no PPE. Four PPE item thumbnails appear at the bottom of the screen as clickable/tappable cards:
+• Boots icon
+• Apron icon
+• Gloves icon
+• Helmet icon
+
+The correct dress-up order is: BOOTS → APRON → GLOVES → HELMET (logical order — lower body first, then body, then hands, then head — helmet last so it doesn't interfere with putting on other items).
+
+INTERACTIVE MECHANICS:
+1. Learner taps each item card in their chosen order.
+2. CORRECT ORDER: each tapped item animates onto the avatar with a satisfying 'snap' effect and a green checkmark. The item card locks. VO confirms each step.
+3. WRONG ORDER (e.g. helmet first, then apron): The item card glows red briefly and bounces back. A tooltip appears: 'Put the helmet on last — it's harder to put on the apron and gloves once the helmet is on your head.'
+4. SKIP AND STRIKE: If learner tries to proceed with any item missing (a 'Strike Arc' button appears after any two items are equipped), the avatar reaches for the electrode holder → close-up arc flash on an unprotected eye area → screen briefly white-flashes → fail message: 'You attempted to strike the arc with [missing item] not worn. Even a brief exposure to arc flash without a helmet causes arc eye — a painful, temporary blindness. Always complete your PPE before striking.'
+5. COMPLETE: All four items correctly equipped → avatar stands fully geared up → completion animation with a brief summary checklist displayed.
+
+
+
+
+
+
+
+VO: Boots first, then apron, then gloves, then helmet — that's the correct sequence. The helmet goes on last because once it's on your head, it's much harder to tie the apron or pull on the gloves. And remember — you never skip steps. Not once. An arc flash to an unprotected eye causes arc eye — and it's as painful as it sounds.
+

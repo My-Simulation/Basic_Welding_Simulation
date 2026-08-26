@@ -49,8 +49,8 @@ public class Focus_MOT : MonoBehaviour
         }
 
         // Basic LineRenderer setup
-        lineRenderer.startWidth = 0.02f;
-        lineRenderer.endWidth = 0.05f;
+        lineRenderer.startWidth = 0.01f;
+        lineRenderer.endWidth = 0.011f;
         lineRenderer.material = new Material(Shader.Find("Sprites/Default"));
         lineRenderer.endColor = EndColor;
         lineRenderer.startColor =StartColor ;

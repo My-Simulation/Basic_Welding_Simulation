@@ -7,7 +7,7 @@ public class Focus_POS : MonoBehaviour
 {
     public Transform targetTransform;
     private CameraController_SUM cameraController;
-    private CameraController_LOR cameraController2;
+   // private CameraController_LOR cameraController2;
     public Transform targetModel;
     public Transform centerOfModel;
     [HideInInspector] public Transform transformLabel;
@@ -23,7 +23,7 @@ public class Focus_POS : MonoBehaviour
     private void Start()
     {
         cameraController = FindAnyObjectByType<CameraController_SUM>();
-        cameraController2 = FindAnyObjectByType<CameraController_LOR>();
+    //    cameraController2 = FindAnyObjectByType<CameraController_LOR>();
         transformLabel = transform.GetChild(0).transform;
         // Get or add LineRenderer component
         lineRenderer = gameObject.GetComponent<LineRenderer>();
@@ -46,43 +46,43 @@ public class Focus_POS : MonoBehaviour
         TipsManager.instance.ResetAllLabels();
         if(isPOS)
         {
-            if (cameraController2.focusedObject != centerOfModel)
-            {
-                GetComponent<SetInfo>().SetInfoOnScreen();
-                if (Wooden)
-                {
-                    AudioManager.instance.Play(10);
-                }
-                if (Fork)
-                {
-                    AudioManager.instance.Play(11);
-                }
-                TipsManager.instance.SetThisActive(transformLabel.GetComponent<Image>());
-                //Means we are going to focus on this first time
-                lineRenderer.startColor = new Color(0, 1, 1, 1);
-                lineRenderer.endColor = new Color(0, 1, 1, 1f);
-                transform.GetChild(1).GetChild(0).GetComponent<Image>().color = lineRenderer.startColor = new Color(0, 1, 1, 1);
-            }
-            else
-            {
-                if (AudioManager.instance)
-                {
-                    AudioManager.instance.StopAudioToBePlayedFromLanguageChange();
-                }
-                else if (AudioManager_SUM.instance)
-                {
-                    AudioManager_SUM.instance.StopAudioToBePlayedFromLanguageChange();
-                }
-                if (GameManager_Microorganisms.instance != null)
-                {
-                    GameManager_Microorganisms.instance.ClearAllPreviousLabelInfos();
-                }
-                else
-                {
-                    GameManager.instance.ClearAllPreviousLabelInfos();
-                }
-            }
-            cameraController2.FocusOnChild(centerOfModel);
+            // if (cameraController2.focusedObject != centerOfModel)
+            // {
+            //     GetComponent<SetInfo>().SetInfoOnScreen();
+            //     if (Wooden)
+            //     {
+            //         AudioManager.instance.Play(10);
+            //     }
+            //     if (Fork)
+            //     {
+            //         AudioManager.instance.Play(11);
+            //     }
+            //     TipsManager.instance.SetThisActive(transformLabel.GetComponent<Image>());
+            //     //Means we are going to focus on this first time
+            //     lineRenderer.startColor = new Color(0, 1, 1, 1);
+            //     lineRenderer.endColor = new Color(0, 1, 1, 1f);
+            //     transform.GetChild(1).GetChild(0).GetComponent<Image>().color = lineRenderer.startColor = new Color(0, 1, 1, 1);
+            // }
+            // else
+            // {
+            //     if (AudioManager.instance)
+            //     {
+            //         AudioManager.instance.StopAudioToBePlayedFromLanguageChange();
+            //     }
+            //     else if (AudioManager_SUM.instance)
+            //     {
+            //         AudioManager_SUM.instance.StopAudioToBePlayedFromLanguageChange();
+            //     }
+            //     if (GameManager_Microorganisms.instance != null)
+            //     {
+            //         GameManager_Microorganisms.instance.ClearAllPreviousLabelInfos();
+            //     }
+            //     else
+            //     {
+            //         GameManager.instance.ClearAllPreviousLabelInfos();
+            //     }
+            // }
+            // cameraController2.FocusOnChild(centerOfModel);
         }
         else
         {
